@@ -1,0 +1,9 @@
+{
+  "readings": [
+    {"item_id": "ITEM-00001", "temperature_c": 45.0, "humidity_pct": 50.0, "sound_db": 70.0},
+    {"item_id": "ITEM-00001", "temperature_c": 45.5, "humidity_pct": 51.0, "sound_db": 69.0},
+    {"item_id": "ITEM-00001", "temperature_c": 44.8, "humidity_pct": 49.5, "sound_db": 71.0},
+    {"item_id": "ITEM-00001", "temperature_c": 45.2, "humidity_pct": 50.5, "sound_db": 70.5},
+    {"item_id": "ITEM-00001", "temperature_c": 44.9, "humidity_pct": 49.0, "sound_db": 69.8}
+  ]
+}
