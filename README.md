@@ -4,8 +4,6 @@ DLBDSMTP01 – Project: From Model to Production (Task 1).
 
 A local Python prototype that detects unusual temperature, humidity and sound measurements in a simulated wind-turbine component factory. The service returns an item-level anomaly score through a REST API.
 
-This repository contains the submission snapshot of the tested project (development revision `e953417078d04f6b00335ca7d78bea8a8eaf69b9`). The development history is retained separately.
-
 ## Architecture
 
 ```mermaid
